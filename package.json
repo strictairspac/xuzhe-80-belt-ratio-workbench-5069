@@ -22,7 +22,8 @@
     "dev": "vite",
     "check": "vue-tsc --noEmit",
     "build": "npm run check && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:belt": "node --experimental-strip-types --no-warnings --loader ./scripts/ts-loader.js scripts/test-belt.ts && node --experimental-strip-types --no-warnings --loader ./scripts/ts-loader.js scripts/test-belt-storage.ts && node --experimental-strip-types --no-warnings --loader ./scripts/ts-loader.js scripts/test-belt-store.ts"
   },
   "engines": {
     "node": "22.23.4"
